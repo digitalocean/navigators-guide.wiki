@@ -14,7 +14,7 @@
 - [ ] Does the chapter include a way for the reader to verify that the infrastructure they set up works and accomplishes the goal of the chapter?
 
 ### Style
-- [ ] Does the chapter follow the structure of the outline*?
+- [ ] Does the chapter follow the structure of the [chapter template](https://github.com/digitalocean/navigators-guide/wiki/Style-Template)*?
 - [ ] Does the chapter use consistent voice (e.g. first person plural) throughout?
 - [ ] Do you include links to within the GitHub repository when you mention files?
 
