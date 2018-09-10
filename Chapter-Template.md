@@ -1,3 +1,27 @@
+Here's a template with the headers we use. You can copy and paste it to start a new chapter.
+
+```
+# Chapter Title
+
+## Our Setup
+
+## Example (e.g. "Setting Up Load Balancers")
+
+### First Step (e.g. "Creating a Load Balancer")
+
+### Second Step (e.g. "Configuring Custom Health Checks")
+
+### Last Step
+
+### Testing
+
+## What's Next?
+```
+
+Below is a more detailed explanation of what each section should contain.
+
+-----
+
 # Chapter Title
 _A high-level, conceptual explanation._
 
